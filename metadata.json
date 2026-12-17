@@ -1,0 +1,6 @@
+{
+  "name": "13",
+  "description": "A cursed farm at night — occult Three.js horror diorama with crimson starlight, demonic wildlife, and spatialized ritual audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

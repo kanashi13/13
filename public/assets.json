@@ -1,0 +1,14 @@
+{
+  "models": {
+    "crow": null,
+    "goat": null,
+    "bat": null,
+    "spider": null
+  },
+  "hdri": null,
+  "audio": {
+    "qariAh": "https://cdn.mp3quran.net/audio/mishary-alafasy/r1/101.mp3",
+    "jinn": "https://cdn.mp3quran.net/audio/mishary-alafasy/r1/072.mp3",
+    "nas": "https://cdn.mp3quran.net/audio/mishary-alafasy/r1/114.mp3"
+  }
+}
